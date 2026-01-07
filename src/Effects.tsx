@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { subscribe, unsubscribe } from './resources/API';
 
 function useSourceState(sourceId: string) {
-    const [sourceState, setSourceState] = useState({ [sourceId]: -1 });
+    const [sourceState, setSourceState] = useState({});
     const updateState = (payload: number) => {
         setSourceState({ ...sourceState, [sourceId]: payload });
     };
